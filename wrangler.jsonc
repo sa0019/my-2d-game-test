@@ -1,0 +1,7 @@
+{
+"name": "my-2d-game-test2",
+"compatibility_date": "2026-12-14", // 作った日付
+"assets": {
+"directory": "./game-template"
+}
+}
